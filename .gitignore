@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.env
+.venv
+venv/
+*.log
+logs.txt
+gcp_sa_key.json
+.pytest_cache/
+.coverage
+htmlcov/
+*.pdf
